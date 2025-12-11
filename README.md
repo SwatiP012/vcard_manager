@@ -1,7 +1,3 @@
-Here is a **clean, professional, internship-ready README** you can include with your project.
-It is short, clear, and explains everything reviewers need to know.
-
-
 # 📇 VCard Manager — Contacts & Task Management App
 
 A clean Flutter application built as part of an internship assessment, featuring a modern UI and full CRUD operations for both **Contacts** and **Tasks**.
