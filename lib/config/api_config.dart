@@ -1,0 +1,5 @@
+class ApiConfig {
+  static const String baseUrl = "https://api.usedalil.ai/rest"; 
+  static const String apiKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2MWZjYWU1Yy1kOGZhLTQzNmEtYjMzOC03N2YzY2Q0YmQzOTkiLCJ0eXBlIjoiQVBJX0tFWSIsIndvcmtzcGFjZUlkIjoiNjFmY2FlNWMtZDhmYS00MzZhLWIzMzgtNzdmM2NkNGJkMzk5IiwidXNlcldvcmtzcGFjZUlkIjoiYmVhNzFkNDAtYjkzZS00YzA0LWE3MTYtNzUzYzgwOWMzOWVjIiwiaWF0IjoxNzY1MzgxMDMxLCJleHAiOjQ5MTg5ODEwMjIsImp0aSI6ImU3ZWQxM2EzLTFmYWUtNDliMS04ZDljLTkxZWEzY2I2ZmExNiJ9.RdbOcSWvRkUVvyXDCBdTtvqJzlrrMdo3d8Xban36ack";
+  static const String workspaceId = "61fcae5c-d8fa-436a-b338-77f3cd4bd399";
+}
